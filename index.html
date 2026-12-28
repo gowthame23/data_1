@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ejjurothu Gowtham | Data Projects</title>
+<meta name="description" content="Data projects by Ejjurothu Gowtham, B.Tech CSE student at IIIT Sri City: SQL, Python, statistics and dashboards.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a href="#home" class="logo">gowtham<span>.</span></a>
+  <nav id="menu">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#research">Research</a>
+    <a href="#leadership">Leadership</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="nav-actions">
+    <button id="theme" aria-label="Toggle theme">◐</button>
+    <button id="burger" aria-label="Menu">☰</button>
+  </div>
+</header>
+
+<main>
+  <section id="home" class="hero">
+    <div class="hero-text reveal">
+      <p class="mono tag">Hi, I'm</p>
+      <h1>Ejjurothu <span class="grad">Gowtham</span></h1>
+      <p class="role">B.Tech CSE, IIIT Sri City</p>
+      <p class="lead">I clean messy data, test whether patterns are real, and turn the results into clear SQL reports, models and dashboards.</p>
+      <div class="cta">
+        <a class="btn primary" href="#projects">View Projects</a>
+        <a class="btn" href="Ejjurothu_Gowtham_Resume.pdf" download>Download Resume</a>
+        <a class="btn ghost" href="#contact">Contact</a>
+      </div>
+      <div class="socials">
+        <a href="https://github.com/gowthame23" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://linkedin.com/in/gowtham-ejjurothu" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:gowthamejjurothu@gmail.com">Email</a>
+      </div>
+    </div>
+    <div class="hero-photo reveal">
+      <div class="ring"><img src="photo.jpg" alt="Portrait of Ejjurothu Gowtham"></div>
+    </div>
+  </section>
+
+  <section id="about" class="reveal">
+    <h2><span class="mono">01.</span> About</h2>
+    <div class="about-grid">
+      <div>
+        <p>I'm a B.Tech student in Computer Science and Engineering at the Indian Institute of Information Technology, Sri City. I like questions that need careful data work: checking data quality first, picking the right statistical test, and validating models without leakage.</p>
+        <p>My main project analyses 11,033 real landslide events from NASA, where the most interesting finding was not about landslides at all but about who records them. Outside of data, I captain the college badminton team.</p>
+      </div>
+      <div class="stats">
+        <div><b>11,033</b><span>Real NASA events analysed</span></div>
+        <div><b>99.72%</b><span>Country-mapping accuracy</span></div>
+        <div><b>Top 0.1%</b><span>Unstop Talent Park 2025</span></div>
+        <div><b>93.9%</b><span>Intermediate (MPC)</span></div>
+      </div>
+    </div>
+    <div class="edu">
+      <div class="edu-item"><span class="date mono">Aug 2023 - Present</span><h3>IIIT Sri City</h3><p>B.Tech in Computer Science and Engineering</p></div>
+      <div class="edu-item"><span class="date mono">Jun 2021 - Jun 2023</span><h3>Narayana Junior College, Vellanki</h3><p>Intermediate (MPC), 93.9%</p></div>
+      <div class="edu-item"><span class="date mono">Jun 2016 - Apr 2021</span><h3>Viswabarthi High School, Gudivada</h3><p>SSC, Olympiad Batch, GPA 10/10</p></div>
+    </div>
+  </section>
+
+  <section id="skills" class="reveal">
+    <h2><span class="mono">02.</span> Skills</h2>
+    <div class="cards skills">
+      <div class="card"><h3>Data Analysis</h3><div class="chips"><i>SQL</i><i>Joins &amp; CTEs</i><i>Window functions</i><i>Python</i><i>Pandas</i><i>NumPy</i><i>Jupyter</i></div></div>
+      <div class="card"><h3>Statistics</h3><div class="chips"><i>Hypothesis testing</i><i>Chi-square</i><i>t-test</i><i>Mann-Whitney</i><i>Kruskal-Wallis</i><i>Bootstrap CIs</i><i>Changepoint detection</i></div></div>
+      <div class="card"><h3>Machine Learning</h3><div class="chips"><i>scikit-learn</i><i>Logistic Regression</i><i>Random Forest</i><i>Leakage-free validation</i><i>PyTorch</i></div></div>
+      <div class="card"><h3>Visualization &amp; BI</h3><div class="chips"><i>Power BI</i><i>Matplotlib</i><i>Plotly</i><i>Folium</i><i>GeoPandas</i></div></div>
+      <div class="card"><h3>Databases &amp; Tools</h3><div class="chips"><i>SQLite</i><i>PostgreSQL</i><i>MongoDB</i><i>Git</i><i>GitHub</i></div></div>
+    </div>
+  </section>
+
+  <section id="projects" class="reveal">
+    <h2><span class="mono">03.</span> Projects</h2>
+    <div class="cards">
+      <article class="card project">
+        <h3>Global Landslide Risk Analysis</h3>
+        <p class="sub">Real data: NASA Global Landslide Catalog, 11,033 events</p>
+        <img class="shot" src="img/landslide_reporting_bias.png" alt="Charts showing how landslide reporting is concentrated in a few countries" loading="lazy">
+        <ul>
+          <li>Audited 11,033 NASA catalog rows (307 near-duplicates, 2,849 coarse coordinates) and resolved 1,527 missing countries via Natural Earth point-in-polygon mapping (99.72% accuracy on 9,224 known rows).</li>
+          <li>Measured reporting concentration (US: 32.7% events / 0.3% deaths vs India: 13.6% / 23.4%), applied Pettitt changepoint gating (2010–2017 = 87%), and found a late-July non-US monsoon peak (Rayleigh Z = 354.08).</li>
+          <li>Trained temporal fatality models (&lt;=2015 vs 2016–17, excluding 1,385 null rows) reaching ROC-AUC 0.836 vs 0.571 rule baseline, backed by a SQLite warehouse, interactive maps, and a Power BI .pbip model.</li>
+        </ul>
+        <div class="chips"><i>Python</i><i>Pandas</i><i>SciPy</i><i>GeoPandas</i><i>scikit-learn</i><i>SQLite</i><i>Power BI</i></div>
+        <div class="links">
+          <a class="link" href="dashboards/landslide/index.html" target="_blank" rel="noopener">Live dashboard →</a>
+          <a class="link" href="dashboards/landslide/landslide_density_map.html" target="_blank" rel="noopener">Density map →</a>
+          <a class="link" href="dashboards/landslide/fatality_hotspots_map.html" target="_blank" rel="noopener">Fatality hotspots →</a>
+          <a class="link" href="https://github.com/gowthame23/IED-GCN" target="_blank" rel="noopener">GitHub →</a>
+        </div>
+      </article>
+    </div>
+    <div class="cards two" style="margin-top:20px">
+      <article class="card project">
+        <h3>Student Success Analytics</h3>
+        <p class="sub">EduAxis · synthetic data, 5,000 students</p>
+        <img class="shot" src="img/student_item_analysis.png" alt="Exam question difficulty plotted against discrimination" loading="lazy">
+        <ul>
+          <li>Built a student-grouped early-warning model on 20,000 synthetic enrollments, reaching ROC-AUC 0.956 on unseen students using only first-4-week features.</li>
+          <li>Ranked teachers by exam value-added, recovering planted effects (Spearman 1.0) vs raw pass rates (-0.6); item analysis flagged all 3 planted faulty questions across 6 SQL reports.</li>
+        </ul>
+        <div class="chips"><i>Python</i><i>Pandas</i><i>scikit-learn</i><i>SQL</i><i>SQLite</i><i>Power BI</i></div>
+        <div class="links">
+          <a class="link" href="dashboards/student-success/index.html" target="_blank" rel="noopener">Live dashboard →</a>
+          <a class="link" href="https://github.com/gowthame23/edu_axis" target="_blank" rel="noopener">GitHub →</a>
+        </div>
+      </article>
+      <article class="card project">
+        <h3>Campus Operations Analytics</h3>
+        <p class="sub">CampusPulse · PostgreSQL/SQLite app · synthetic analytics (50,000 complaints)</p>
+        <img class="shot" src="img/campus_sla_breach.png" alt="SLA breach rate by department" loading="lazy">
+        <ul>
+          <li>Built a star-schema SQLite warehouse (7 dimensions, 4 fact tables) and SQL KPIs covering resolution skew (median 11.3 h, 90th percentile 36.7 h) after cleaning 339 inverted timestamps.</li>
+          <li>Trained a temporal SLA breach classifier (Jan–Sep vs Oct–Dec) reaching ROC-AUC 0.799 and PR-AUC 0.733 on synthetic holdout data.</li>
+        </ul>
+        <div class="chips"><i>Python</i><i>Pandas</i><i>scikit-learn</i><i>SQL</i><i>SQLite</i><i>Star schema</i><i>PostgreSQL</i><i>Power BI</i></div>
+        <div class="links">
+          <a class="link" href="dashboards/campus-operations/index.html" target="_blank" rel="noopener">Live dashboard →</a>
+          <a class="link" href="https://github.com/gowthame23/campus_pulse" target="_blank" rel="noopener">GitHub →</a>
+        </div>
+      </article>
+    </div>
+    <p class="note">Synthetic data was generated to test the methods; those results show the pipeline works, not facts about real students or campuses.</p>
+  </section>
+
+  <section id="research" class="reveal">
+    <h2><span class="mono">04.</span> Research</h2>
+    <div class="timeline">
+      <div class="t-item">
+        <span class="date mono">Jan 2026 - Apr 2026</span>
+        <h3>IED-GCN: Landslide Susceptibility Assessment</h3>
+        <p class="sub">Under Prof. Arun P.V., Dept. of CSE, IIIT Sri City</p>
+        <p>Reimplemented Li et al.'s IED-GCN (IEEE TGRS, 2025) and a one-hot/logit variant in PyTorch, then audited 5 seeds under contiguous spatial block splits: Kappa 0.978 ± 0.012 vs 0.969 ± 0.031 (paired t p = 0.41; TOST equivalence inconclusive at n = 5).</p>
+        <p>Plain Logistic Regression and Random Forest spatial baselines reach Kappa 0.92–0.94 on the same raster, showing neither superiority nor equivalence at 5 seeds.</p>
+        <div class="chips"><i>PyTorch</i><i>Statistical testing</i><i>Model evaluation</i></div>
+        <a class="link" href="https://github.com/gowthame23/IED-GCN" target="_blank" rel="noopener">GitHub →</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="leadership" class="reveal">
+    <h2><span class="mono">05.</span> Leadership &amp; Achievements</h2>
+    <div class="cards two">
+      <div class="card">
+        <h3>Positions of Responsibility</h3>
+        <ul class="plain">
+          <li><b>Badminton Captain, IIIT Sri City</b> <span class="date mono">Aug 2025 - Present</span><br>Led the team: training sessions, selection and match strategy for tournaments.</li>
+          <li><b>NSS Volunteer</b> <span class="date mono">Nov 2023 - May 2026</span><br>Social outreach and community service initiatives.</li>
+          <li><b>Stalls Team, Abhisarga 2024</b> <span class="date mono">Feb - Apr 2024</span><br>Coordinated vendors and managed stall logistics at the annual college fest.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Achievements &amp; Certifications</h3>
+        <ul class="plain">
+          <li>Qualified for Round 2 of Unstop Talent Park 2025 (Top 0.1% among 370,000+ participants).</li>
+          <li>Represented IIIT Sri City in inter-college badminton tournaments.</li>
+          <li>Completed Python Skill Up certification by GeeksforGeeks (Nation Skill Up).</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="reveal contact">
+    <h2><span class="mono">06.</span> Get in touch</h2>
+    <p class="lead">I'm open to internships and data projects. My inbox is always open.</p>
+    <a class="btn primary big" href="mailto:gowthamejjurothu@gmail.com">gowthamejjurothu@gmail.com</a>
+    <div class="socials center">
+      <a href="tel:+917993575379">+91 7993575379</a>
+      <a href="https://github.com/gowthame23" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://linkedin.com/in/gowtham-ejjurothu" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <p class="loc">Andhra Pradesh, India</p>
+  </section>
+</main>
+
+<footer>© <span id="year"></span> Ejjurothu Gowtham</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

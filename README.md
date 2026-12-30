@@ -11,7 +11,7 @@ A single static page (HTML, CSS and a small script) with no build step, showing 
 
 | Project | Live dashboard | Source |
 |---|---|---|
-| Global Landslide Risk Analysis (real NASA data) | https://gowthame23.github.io/data_1/dashboards/landslide/ | https://github.com/gowthame23/IED-GCN |
+| Global Landslide Risk Analysis (real NASA data) | https://gowthame23.github.io/data_1/dashboards/landslide/ | https://github.com/gowthame23/landslide-analysis |
 | Student Success Analytics (synthetic data) | https://gowthame23.github.io/data_1/dashboards/student-success/ | https://github.com/gowthame23/edu_axis |
 | Campus Operations Analytics (synthetic data) | https://gowthame23.github.io/data_1/dashboards/campus-operations/ | https://github.com/gowthame23/campus_pulse |
 

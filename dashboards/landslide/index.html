@@ -50,7 +50,7 @@
     <div class="header">
         <div>
             <h1>Landslide analysis dashboard (NASA catalog)</h1>
-            <p style="color: #94a3b8; font-size: 0.875rem;">NASA Global Landslide Catalog (GLC) & IED-GCN Evaluation</p>
+            <p style="color: #94a3b8; font-size: 0.875rem;">NASA Global Landslide Catalog (GLC), 1988-2017</p>
         </div>
         <div class="badge">Real data: 11,033 Events</div>
     </div>
@@ -60,7 +60,7 @@
         <div class="tab" onclick="switchTab(1)">2. Time & Seasonality</div>
         <div class="tab" onclick="switchTab(2)">3. Triggers & Lethality</div>
         <div class="tab" onclick="switchTab(3)">4. Reporting Bias & Gini</div>
-        <div class="tab" onclick="switchTab(4)">5. Model Results vs Baselines</div>
+        <div class="tab" onclick="switchTab(4)">5. Death-Risk Model</div>
     </div>
 
     <div class="content">
@@ -143,16 +143,16 @@
             </div>
         </div>
 
-        <!-- Page 5: Model Results -->
+        <!-- Page 5: Death-risk model -->
         <div class="page" id="page-4">
             <div class="chart-grid">
                 <div class="chart-card">
-                    <div id="chart-model-kappa" style="height: 400px;"></div>
-                    <div class="so-what"><strong>In short:</strong> Spatial-split kappa: paper model 0.9691 ± 0.0309, my model 0.9777 ± 0.0123, paired t-test p = 0.4050. The gap is within seed noise; with 5 seeds only a gap of 0.0553 or more could be seen.</div>
+                    <div id="chart-model-auc" style="height: 400px;"></div>
+                    <div class="so-what"><strong>In short:</strong> Trained on landslides up to 2015 and tested on 2,387 from 2016-2017 (18.5% deadly). Random forest ROC-AUC 0.84 and logistic regression 0.83, against 0.57 for a simple rule (0.5 = coin flip).</div>
                 </div>
                 <div class="chart-card">
-                    <div id="chart-spatial-drop" style="height: 400px;"></div>
-                    <div class="so-what"><strong>In short:</strong> Holding out whole areas lowers kappa by 0.0203 (paper model) and 0.0117 (my model): random splits look better than they should. Plain logistic regression already reaches AUC 0.995 on the spatial split.</div>
+                    <div id="chart-model-features" style="height: 400px;"></div>
+                    <div class="so-what"><strong>In short:</strong> The strongest signals are whether the landslide was above a road and its size. Guessing "nobody dies" every time is 81% accurate, which is why ROC-AUC is used instead of accuracy.</div>
                 </div>
             </div>
         </div>
@@ -265,27 +265,27 @@
         }, { responsive: true });
 
         // Render Page 5 Charts
-        Plotly.newPlot('chart-model-kappa', [{
-            x: ['Paper Model (Spatial)', 'Our Model (Spatial)'],
-            y: [0.9691, 0.9777],
-            error_y: { type: 'data', array: [0.0309, 0.0123], visible: true },
+        Plotly.newPlot('chart-model-auc', [{
+            x: ['Simple rule', 'Logistic regression', 'Random forest'],
+            y: [0.5711, 0.8319, 0.8361],
             type: 'bar',
-            marker: { color: ['#94a3b8', '#2563eb'] }
+            marker: { color: ['#94a3b8', '#60a5fa', '#2563eb'] }
         }], {
-            title: 'IED-GCN Spatial Split Cohen Kappa (Mean ± Std over 5 Seeds)',
-            yaxis: { title: 'Cohen Kappa', range: [0.94, 1.0] },
+            title: 'Predicting deadly landslides: ROC-AUC on 2016-2017',
+            yaxis: { title: 'ROC-AUC', range: [0.5, 1.0] },
             margin: { t: 40, b: 40, l: 60, r: 40 }
         }, { responsive: true });
 
-        Plotly.newPlot('chart-spatial-drop', [{
-            x: ['Paper Random', 'Paper Spatial', 'Our Random', 'Our Spatial', 'LR Random', 'LR Spatial'],
-            y: [0.9894, 0.9691, 0.9894, 0.9777, 0.9606, 0.9238],
+        Plotly.newPlot('chart-model-features', [{
+            x: [0.0545, 0.0576, 0.0755, 0.116, 0.144, 0.1561],
+            y: ["landslide size medium", "location accuracy exact", "landslide setting unknown", "landslide size large", "landslide size small", "landslide setting above road"],
             type: 'bar',
-            marker: { color: ['#93c5fd', '#1d4ed8', '#86efac', '#15803d', '#fde047', '#ca8a04'] }
+            orientation: 'h',
+            marker: { color: '#2563eb' }
         }], {
-            title: 'Performance Drop: Random Split vs Spatial Block Split',
-            yaxis: { title: 'Cohen Kappa', range: [0.90, 1.0] },
-            margin: { t: 40, b: 80, l: 60, r: 40 }
+            title: 'What the random forest relies on most',
+            xaxis: { title: 'Importance' },
+            margin: { t: 40, b: 60, l: 220, r: 40 }
         }, { responsive: true });
     </script>
 </body>

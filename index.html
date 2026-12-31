@@ -38,7 +38,7 @@
 <main>
   <section id="home" class="hero">
     <div class="hero-text">
-      <p class="hello mono"><span class="wave">👋</span> Hi, I'm</p>
+      <p class="hello mono">Hi, I'm</p>
       <h1 class="name"><span class="line"><span>Ejjurothu</span></span><span class="line"><span class="grad">Gowtham</span></span></h1>
       <p class="role">I <span class="rotator" data-words="clean messy data|test if patterns are real|write SQL reports|build dashboards">clean messy data</span><span class="caret" aria-hidden="true"></span></p>
       <p class="lead">B.Tech CSE student at IIIT Sri City. I clean messy data, test whether patterns are real, and turn the results into clear SQL reports, models and dashboards.</p>
@@ -116,20 +116,20 @@
     </article>
 
     <article class="project flip reveal" style="--tint:#ef4444">
-      <a class="shot" href="dashboards/student-success/index.html" target="_blank" rel="noopener" aria-label="Open the student success dashboard">
-        <div class="bar"><i></i><i></i><i></i><span class="mono">student-success dashboard</span></div>
-        <img src="img/student.webp" alt="Student success dashboard: course failure rate by attendance and teacher rankings" loading="lazy" width="1200" height="750">
+      <a class="shot" href="dashboards/student-success/index.html" target="_blank" rel="noopener" aria-label="Open the EduAxis dashboard">
+        <div class="bar"><i></i><i></i><i></i><span class="mono">EduAxis dashboard</span></div>
+        <img src="img/student.webp" alt="EduAxis dashboard: course failure rate by attendance and teacher rankings" loading="lazy" width="1200" height="750">
       </a>
       <div class="info">
         <p class="kicker mono">02 · Synthetic data</p>
-        <h3>Student Success Analytics</h3>
+        <h3>EduAxis</h3>
         <p class="sub">Which students need help early, and are teachers being ranked fairly?</p>
         <ul>
           <li>Built an early-warning model that flags at-risk students from their first 4 weeks (ROC-AUC 0.956 on unseen students).</li>
           <li>Showed that ranking teachers by pass rate is misleading: an ability-adjusted score matched the true ranking exactly, while pass rates ranked teachers nearly backwards.</li>
           <li>Detected all 3 faulty quiz questions and wrote 6 SQL reports on attendance vs grades, pass rates and student groups.</li>
         </ul>
-        <div class="chips"><i>Python</i><i>Pandas</i><i>scikit-learn</i><i>SQL</i><i>Power BI</i></div>
+        <div class="chips"><i>Python</i><i>Pandas</i><i>scikit-learn</i><i>SQL</i><i>Plotly</i></div>
         <div class="links">
           <a class="link" href="dashboards/student-success/index.html" target="_blank" rel="noopener">Dashboard <b>↗</b></a>
           <a class="link" href="https://github.com/gowthame23/edu_axis" target="_blank" rel="noopener">GitHub <b>↗</b></a>
@@ -138,19 +138,19 @@
     </article>
 
     <article class="project reveal" style="--tint:#0ea5e9">
-      <a class="shot" href="dashboards/campus-operations/index.html" target="_blank" rel="noopener" aria-label="Open the campus operations dashboard">
-        <div class="bar"><i></i><i></i><i></i><span class="mono">campus-operations dashboard</span></div>
-        <img src="img/campus.webp" alt="Campus operations dashboard: deadline misses by department and complaint funnel" loading="lazy" width="1200" height="750">
+      <a class="shot" href="dashboards/campus-operations/index.html" target="_blank" rel="noopener" aria-label="Open the CampusPulse dashboard">
+        <div class="bar"><i></i><i></i><i></i><span class="mono">CampusPulse dashboard</span></div>
+        <img src="img/campus.webp" alt="CampusPulse dashboard: deadline misses by department and complaint funnel" loading="lazy" width="1200" height="750">
       </a>
       <div class="info">
         <p class="kicker mono">03 · Synthetic data</p>
-        <h3>Campus Operations Analytics</h3>
+        <h3>CampusPulse</h3>
         <p class="sub">How fast do campus departments fix complaints, and which ones will miss their deadline?</p>
         <ul>
           <li>Designed a reporting database (7 dimension, 4 fact tables) and SQL to measure complaint fix times by department (median 11.3 h, slowest 10% over 36.7 h).</li>
           <li>After fixing 339 invalid timestamps, built a model that flags complaints likely to miss their deadline (ROC-AUC 0.80, trained on Jan-Sep, tested on Oct-Dec).</li>
         </ul>
-        <div class="chips"><i>Python</i><i>Pandas</i><i>scikit-learn</i><i>SQL</i><i>Power BI</i></div>
+        <div class="chips"><i>Python</i><i>Pandas</i><i>scikit-learn</i><i>SQL</i><i>Plotly</i></div>
         <div class="links">
           <a class="link" href="dashboards/campus-operations/index.html" target="_blank" rel="noopener">Dashboard <b>↗</b></a>
           <a class="link" href="https://github.com/gowthame23/campus_pulse" target="_blank" rel="noopener">GitHub <b>↗</b></a>
@@ -190,7 +190,7 @@
       <div class="card glow-card reveal"><span class="ico">⌕</span><h3>Data Analysis</h3><div class="chips"><i>SQL</i><i>Joins &amp; CTEs</i><i>Window functions</i><i>Python</i><i>Pandas</i><i>NumPy</i><i>Jupyter</i></div></div>
       <div class="card glow-card reveal"><span class="ico">σ</span><h3>Statistics</h3><div class="chips"><i>Hypothesis testing</i><i>Chi-square</i><i>t-test</i><i>Confidence intervals</i><i>Correlation</i></div></div>
       <div class="card glow-card reveal"><span class="ico">◈</span><h3>Machine Learning</h3><div class="chips"><i>scikit-learn</i><i>Logistic Regression</i><i>Random Forest</i><i>Fair train/test splits</i><i>PyTorch</i></div></div>
-      <div class="card glow-card reveal"><span class="ico">▤</span><h3>Visualization &amp; BI</h3><div class="chips"><i>Power BI</i><i>Matplotlib</i><i>Folium</i><i>GeoPandas</i><i>Streamlit</i></div></div>
+      <div class="card glow-card reveal"><span class="ico">▤</span><h3>Visualization &amp; BI</h3><div class="chips"><i>Power BI</i><i>Plotly</i><i>Matplotlib</i><i>Folium</i><i>GeoPandas</i><i>Streamlit</i></div></div>
       <div class="card glow-card reveal"><span class="ico">⛁</span><h3>Databases &amp; Tools</h3><div class="chips"><i>SQLite</i><i>PostgreSQL</i><i>MongoDB</i><i>Git</i><i>GitHub</i></div></div>
       <div class="card glow-card reveal"><span class="ico">✦</span><h3>Soft Skills</h3><div class="chips"><i>Problem Solving</i><i>Communication</i><i>Leadership</i><i>Teamwork</i></div></div>
     </div>

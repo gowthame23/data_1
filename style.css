@@ -1,14 +1,14 @@
 /* ---------- theme ---------- */
 :root{
   --bg:#07090f; --bg2:#0d111b; --card:rgba(255,255,255,.035); --card-solid:#10141f; --text:#e8ebf3; --muted:#98a2b8;
-  --accent:#38bdf8; --accent2:#34d399; --accent3:#a78bfa; --border:rgba(255,255,255,.08); --glow:rgba(56,189,248,.32);
-  --blob1:#0369a1; --blob2:#047857; --blob3:#6d28d9; --blob-op:.45;
+  --accent:#2dd4bf; --accent2:#2dd4bf; --accent3:#2dd4bf; --border:rgba(255,255,255,.08); --glow:rgba(45,212,191,.14);
+  --blob1:#134e4a; --blob2:#134e4a; --blob3:#134e4a; --blob-op:.22; --btn:#0f766e;
   --head:"Space Grotesk",Inter,system-ui,sans-serif;
 }
 :root[data-theme="light"]{
   --bg:#f6f7fb; --bg2:#eceff7; --card:rgba(255,255,255,.75); --card-solid:#ffffff; --text:#121624; --muted:#555f75;
-  --accent:#0284c7; --accent2:#059669; --accent3:#7c3aed; --border:rgba(15,23,42,.1); --glow:rgba(2,132,199,.22);
-  --blob1:#7dd3fc; --blob2:#6ee7b7; --blob3:#c4b5fd; --blob-op:.55;
+  --accent:#0f766e; --accent2:#0f766e; --accent3:#0f766e; --border:rgba(15,23,42,.1); --glow:rgba(15,118,110,.14);
+  --blob1:#99f6e4; --blob2:#99f6e4; --blob3:#99f6e4; --blob-op:.3; --btn:#0f766e;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
@@ -277,3 +277,16 @@ footer{position:relative;z-index:1;text-align:center;padding:30px;color:var(--mu
 
 /* data portfolio: note under the projects */
 .note{color:var(--muted);font-size:.86rem;margin-top:-40px;margin-bottom:10px;padding:14px 18px;border:1px dashed var(--border);border-radius:12px}
+
+/* ---------- calm, professional colours: one accent, no rainbow ---------- */
+.grad{background:none;color:var(--accent);-webkit-text-fill-color:currentColor;animation:none}
+.btn.primary{background:var(--btn);color:#fff}
+.progress{background:var(--accent)}
+.ring::before{background:var(--accent);animation:none;opacity:.85}
+.ring::after{background:var(--accent);animation:none;opacity:.12}
+.project{--tint:var(--accent)!important}
+.kicker{filter:none}
+.bar i,.bar i:nth-child(2),.bar i:nth-child(3){background:color-mix(in srgb,var(--muted) 45%,transparent)}
+.stats b{background:none;color:var(--text);-webkit-text-fill-color:currentColor}
+.contact-box::before{background:conic-gradient(from var(--a,0deg),transparent 75%,var(--accent),transparent)}
+.spot{opacity:.25}

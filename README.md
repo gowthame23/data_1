@@ -12,8 +12,8 @@ A single static page (HTML, CSS and a small script) with no build step, showing 
 | Project | Live | Source |
 |---|---|---|
 | Landslide Risk Analysis (real NASA data) | Website: https://landslide-analysis-gowtham.streamlit.app, dashboard: https://gowthame23.github.io/data_1/dashboards/landslide/ | https://github.com/gowthame23/landslide-analysis |
-| Student Success Analytics (synthetic data) | https://gowthame23.github.io/data_1/dashboards/student-success/ | https://github.com/gowthame23/edu_axis |
-| Campus Operations Analytics (synthetic data) | https://gowthame23.github.io/data_1/dashboards/campus-operations/ | https://github.com/gowthame23/campus_pulse |
+| EduAxis (synthetic data) | https://gowthame23.github.io/data_1/dashboards/student-success/ | https://github.com/gowthame23/edu_axis |
+| CampusPulse (synthetic data) | https://gowthame23.github.io/data_1/dashboards/campus-operations/ | https://github.com/gowthame23/campus_pulse |
 | IED-GCN research | https://ied-gcn-gowtham.streamlit.app | https://github.com/gowthame23/IED-GCN |
 
 The dashboards in `dashboards/` are copies of the ones in each project. Each is a self-contained HTML file whose charts load Plotly or Leaflet from a CDN.

@@ -33,4 +33,4 @@ python -m http.server 8080
 - `script.js`: theme switch, mobile menu, typed words in the header, scroll reveal, count-up numbers and mouse effects. The page still shows everything if this file fails to load
 - `img/`: project pictures: the landslide website, the two dashboards and the IED-GCN risk map
 - `dashboards/`: the three dashboards
-- `photo.jpg`, `Ejjurothu_Gowtham_Resume.pdf`: profile photo and downloadable resume
+- `photo.jpg`: profile photo
